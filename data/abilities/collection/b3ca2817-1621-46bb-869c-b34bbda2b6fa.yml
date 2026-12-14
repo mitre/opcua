@@ -6,9 +6,9 @@
     Browse an OPC-UA server's address space from a starting node, enumerating the
     nodes (objects and variables) it exposes. Maps out the process model for
     targeting.
-  tactic: discovery
-  technique_id: T0846
-  technique_name: Remote System Discovery
+  tactic: collection
+  technique_id: T0861
+  technique_name: Point & Tag Identification
   executors:
   - platform: linux
     name: sh

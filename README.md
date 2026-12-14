@@ -21,7 +21,7 @@ fieldmanual, once the Caldera server is running.
 | Ability | Tactic | Technique |
 |---|---|---|
 | OPC-UA - Read Endpoints | Discovery | T0846 Remote System Discovery |
-| OPC-UA - Browse Address Space | Discovery | T0846 Remote System Discovery |
+| OPC-UA - Browse Address Space | Collection | T0861 Point & Tag Identification |
 | OPC-UA - Read Node | Collection | T0801 Monitor Process State |
 | OPC-UA - Write Node | Impair Process Control | T0836 Modify Parameter |
 | OPC-UA - Call Method | Execution | T0871 Execution through API |

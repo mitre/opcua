@@ -1,7 +1,7 @@
 # OPC-UA
 OPC Unified Architecture (OPC-UA) protocol abilities for Caldera for OT.
 
-v1.0.0 released 3 Nov 2026
+v1.0.1 released 13 Dec 2026
 
 ## Overview
 The OPC-UA plugin provides __5__ unique abilities specific to the OPC-UA protocol. This is accomplished not through exploitation, but rather by leveraging native functionality within the protocol. The specification for the OPC-UA protocol is available free of charge from [the OPC Foundation](https://reference.opcfoundation.org/).
@@ -11,6 +11,7 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the OPC-U
 |Collection|Discovery|Execution|Impair-Process-Control|
 |:--|:--|:--|:--|
 |Monitor Process State|Remote System Discovery|Execution through API|Modify Parameter|
+|Point & Tag Identification||||
 
 ### Ability Overview Tables
 The following table(s) list each plugin ability by their corresponding tactic.
@@ -18,12 +19,12 @@ The following table(s) list each plugin ability by their corresponding tactic.
 #### Collection Abilities
 |Name|Tactic|Technique|Technique Id|
 |:--|:--|:--|:--|
+|[OPC-UA - Browse Address Space](#opc-ua---browse-address-space)|collection|Point & Tag Identification|T0861|
 |[OPC-UA - Read Node](#opc-ua---read-node)|collection|Monitor Process State|T0801|
 
 #### Discovery Abilities
 |Name|Tactic|Technique|Technique Id|
 |:--|:--|:--|:--|
-|[OPC-UA - Browse Address Space](#opc-ua---browse-address-space)|discovery|Remote System Discovery|T0846|
 |[OPC-UA - Read Endpoints](#opc-ua---read-endpoints)|discovery|Remote System Discovery|T0846|
 
 #### Execution Abilities

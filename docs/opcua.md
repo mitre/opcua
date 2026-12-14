@@ -18,12 +18,12 @@ The following table(s) list each plugin ability by their corresponding tactic.
 #### Collection Abilities
 |Name|Tactic|Technique|Technique Id|
 |:--|:--|:--|:--|
+|[OPC-UA - Browse Address Space](#opc-ua---browse-address-space)|collection|Point & Tag Identification|T0861|
 |[OPC-UA - Read Node](#opc-ua---read-node)|collection|Monitor Process State|T0801|
 
 #### Discovery Abilities
 |Name|Tactic|Technique|Technique Id|
 |:--|:--|:--|:--|
-|[OPC-UA - Browse Address Space](#opc-ua---browse-address-space)|discovery|Remote System Discovery|T0846|
 |[OPC-UA - Read Endpoints](#opc-ua---read-endpoints)|discovery|Remote System Discovery|T0846|
 
 #### Execution Abilities

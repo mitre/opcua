@@ -1,7 +1,7 @@
 # OPC-UA
 OPC Unified Architecture (OPC-UA) protocol abilities for Caldera for OT.
 
-v1.0.0 released 3 Nov 2026
+v1.0.1 released 13 Dec 2026
 
 ## Overview
 The OPC-UA plugin provides __5__ unique abilities specific to the OPC-UA protocol. This is accomplished not through exploitation, but rather by leveraging native functionality within the protocol. The specification for the OPC-UA protocol is available free of charge from [the OPC Foundation](https://reference.opcfoundation.org/).
